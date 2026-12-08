@@ -54,7 +54,7 @@ const CLIENT_CONFIG = {
   mapsDirectionUrl:
     "https://www.google.com/maps/search/?api=1&query=Kareem+Nawab+Biryani+7+Vallal+MGR+Salai+Maraimalai+Nagar+Tamil+Nadu+603209",
   // 8 Quick Actions (Kisi bhi link ko khali "" rakhne par uska button apne aap hide ho jayega)
-  instagramUrl: "",
+  instagramUrl: "https://www.instagram.com/kareem_nawab_mandi_biryani?avpt=MXB3eXAycmFuY3J4OQ==",
   facebookUrl: "",
   websiteUrl: "",
   googlePageUrl:
